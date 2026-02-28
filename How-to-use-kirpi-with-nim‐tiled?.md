@@ -1,8 +1,10 @@
-[nim_tiled](https://github.com/SkyVault/nim-tiled) is a useful library that imports the maps you create with the [Tiled software](https://www.mapeditor.org/) into the Nim language, parses them, and makes them available for your use. Don’t forget to star the GitHub repository to support the project.
+[nim-tiled](https://github.com/SkyVault/nim-tiled) is a useful library that imports the maps you create with the [Tiled software](https://www.mapeditor.org/) into the Nim language, parses them, and makes them available for your use. Don’t forget to star the GitHub repository to support the project.
 
-In this article, I will explain how you can use **nim_tiled** with **kirpi**.
+In this article, I will explain how you can use **nim-tiled** with **kirpi**.
 
 - First, add nim_tiled to the dependencies section of your project’s .nimble file.
+
+
 
 - Then, in your project’s root directory, run the command nimble install --depsOnly in the terminal. This command will install the newly added dependency to your system for the project. You can now start using nim_tiled with kirpi.
 
