@@ -175,7 +175,6 @@ proc update( dt:float) =
 proc draw() =
   clear(Black)
   draw(levelMap,0,0)
-  #drawTilemapLayer(tiledMap,"Platforms",atlas)
 
 run("kirpi and nim_tiled sample",load,update,draw,config)
 
