@@ -1,0 +1,1 @@
+Welcome to the Kirpi wiki page. Here you will find tutorials and documentation about the Kirpi framework in the future.
