@@ -152,7 +152,6 @@ import kirpi
 import nim_tiled_kirpi
 
 var tiledMap:Map
-var tileSet:Tileset
 var atlas:Texture
 var levelMap:SpriteBatch
 
@@ -166,7 +165,6 @@ proc load() =
     tiledMap = loadTiledMap("src/resources/levels/level0.tmx")
   except TiledError as e:
     stderr.writeLine(e.msg) 
-  tileSet=tiledMap.tilesets[0]
   atlas=newTexture("src/resources/tilesetAtlas.png")
 
   levelMap=tiledMap.toSpriteBatch("Platforms",atlas)
