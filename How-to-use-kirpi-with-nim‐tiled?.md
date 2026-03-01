@@ -8,6 +8,7 @@ In this article, I will explain how you can use **nim-tiled** with **kirpi**.
 
 - Then, in your project’s root directory, run the command ```nimble install --depsOnly``` in the terminal. This command will install the newly added dependency to your system for the project. You can now start using nim_tiled with kirpi.
 
+
 - If you want a cleaner workflow in your projects, you can create a file named nim_tiled_kirpi.nim as shown below and add the procedures you need on top of it. In the example module below, we added a procedure that uses kirpi’s **spritebatch** feature to render tilemap layers with a single draw call. We also included a procedure for querying tiles based on given world coordinates.
 
 ```nim
@@ -147,7 +148,7 @@ export nim_tiled
 
 ```nim
 
-import kirpi/kirpi
+import kirpi
 import nim_tiled_kirpi
 
 var tiledMap:Map
@@ -183,3 +184,4 @@ run("kirpi and nim_tiled sample",load,update,draw,config)
 
 ```
 
+![alt](https://github.com/erayzesen/kirpi-wiki-pages-media/blob/main/nim_tiled_wiki/final_screen.png?raw=true)
