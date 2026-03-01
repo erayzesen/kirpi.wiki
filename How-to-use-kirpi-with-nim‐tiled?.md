@@ -1,6 +1,6 @@
 [nim-tiled](https://github.com/SkyVault/nim-tiled) is a useful library that imports the maps you create with the [Tiled software](https://www.mapeditor.org/) into the Nim language, parses them, and makes them available for your use. Don’t forget to star the GitHub repository to support the project.
 
-In this article, I will explain how you can use **nim-tiled** with **kirpi**.
+In this article, we will explain how you can use **nim-tiled** with **kirpi**.
 
 - First, add nim_tiled to the dependencies section of your project’s .nimble file.
 
@@ -12,7 +12,7 @@ In this article, I will explain how you can use **nim-tiled** with **kirpi**.
 - If you want a cleaner workflow in your projects, you can create a file named nim_tiled_kirpi.nim as shown below and add the procedures you need on top of it. In the example module below, we added a procedure that uses kirpi’s **spritebatch** feature to render tilemap layers with a single draw call. We also included a procedure for querying tiles based on given world coordinates.
 
 ```nim
-
+#nim_tiled_kirpi.nim
 import nim_tiled, math, kirpi
 
 
@@ -147,7 +147,7 @@ export nim_tiled
 - Now, open the game.nim file in your project, import the nim_tiled_kirpi module, and start using it.
 
 ```nim
-
+#game.nim
 import kirpi
 import nim_tiled_kirpi
 
@@ -176,7 +176,7 @@ proc update( dt:float) =
   discard
 
 proc draw() =
-  clear(Black)
+  clear(SkyBlue)
   draw(levelMap,0,0)
 
 run("kirpi and nim_tiled sample",load,update,draw,config)
