@@ -4,11 +4,11 @@ In this article, I will explain how you can use **nim-tiled** with **kirpi**.
 
 - First, add nim_tiled to the dependencies section of your project’s .nimble file.
 
+![alt](https://github.com/erayzesen/kirpi-wiki-pages-media/blob/main/nim_tiled_wiki/requires_nim_tiled.png?raw=true)
 
+- Then, in your project’s root directory, run the command ```nimble install --depsOnly``` in the terminal. This command will install the newly added dependency to your system for the project. You can now start using nim_tiled with kirpi.
 
-- Then, in your project’s root directory, run the command nimble install --depsOnly in the terminal. This command will install the newly added dependency to your system for the project. You can now start using nim_tiled with kirpi.
-
-- To simplify my workflow, I created a file named nim_tiled_kirpi.nim and added an extra abstraction layer on top of it. You can copy this file and use it in your own projects, and further extend it by adding additional procedures according to your needs.
+- If you want a cleaner workflow in your projects, you can create a file named nim_tiled_kirpi.nim as shown below and add the procedures you need on top of it. In the example module below, we added a procedure that uses kirpi’s **spritebatch** feature to render tilemap layers with a single draw call. We also included a procedure for querying tiles based on given world coordinates.
 
 ```nim
 
