@@ -6,7 +6,7 @@ Welcome to the **Kirpi** wiki page. This page aims to serve as a basic reference
 2. Window and Screen
 3. Input
 4. Graphics
-5. Sounds
+5. Sound
 6. Javascript
 
 ### Articles
