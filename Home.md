@@ -2,7 +2,7 @@ Welcome to the **Kirpi** wiki page. This page aims to serve as a basic reference
 
 
 ### Basics of Kirpi
-1. The Anatomy of a Kirpi Application
+1. [The Anatomy of a Kirpi Application](https://github.com/erayzesen/kirpi/wiki/The-Anatomy-of-a-Kirpi-Application)
 2. Window and Screen
 3. Input
 4. Graphics
