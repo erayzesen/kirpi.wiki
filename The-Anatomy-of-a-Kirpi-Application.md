@@ -62,27 +62,27 @@ The config procedure is used to define the technical specifications of your appl
 
 #### Application Settings Breakdown:
 * Performance & Debugging:
-  * `appConfig.fps`: Sets the target frames per second (default is 60)
+  * `AppSettings.fps`: Sets the target frames per second (default is 60)
 
-  * `appConfig.printFPS` & `appConfig.printFrameTime`: Helpful debugging toggles to monitor performance in the console.
+  * `AppSettings.printFPS` & `appSettings.printFrameTime`: Helpful debugging toggles to monitor performance in the console.
 
 * Rendering Quality:
-  * `appConfig.defaultTextureFilter`: Defines how textures are scaled (e.g., `TextureFilterSettings.Linear` for smooth or `TextureFilterSettings.Nearest` for pixel art).
+  * `AppSettings.defaultTextureFilter`: Defines how textures are scaled (e.g., `TextureFilterSettings.Linear` for smooth or `TextureFilterSettings.Nearest` for pixel art).
 
-  * `appConfig.antialias`: A boolean to enable or disable edge smoothing.
+  * `AppSettings.antialias`: A boolean to enable or disable edge smoothing.
 * Window Management:
-  * `appConfig.window.width` & `appConfig.window.height`: Sets the initial resolution of the application window.
+  * `AppSettings.window.width` & `AppSettings.window.height`: Sets the initial resolution of the application window.
 
-  * `appConfig.window.minWidth` & `appConfig.window.minHeight`: Sets the minimum allowable dimensions for the application window. This prevents the UI from breaking or becoming unusable if the user tries to resize the window to an extremely small scale.
+  * `AppSettings.window.minWidth` & `AppSettings.window.minHeight`: Sets the minimum allowable dimensions for the application window. This prevents the UI from breaking or becoming unusable if the user tries to resize the window to an extremely small scale.
 
-  * `appConfig.window.fullscreen` & `appConfig.window.borderless`: Controls the window's display mode.
+  * `AppSettings.window.fullscreen` & `AppSettings.window.borderless`: Controls the window's display mode.
 
-  * `appConfig.window.resizeable`: Determines if the user can manually scale the window.
+  * `AppSettings.window.resizeable`: Determines if the user can manually scale the window.
 
-  * `appConfig.window.alwaysOnTop`: If true, the window stays above all other OS windows.
+  * `AppSettings.window.alwaysOnTop`: If true, the window stays above all other OS windows.
 
 * Branding:
-  * `appConfig.iconPath`: Path to a 32-bit RGBA PNG file to be used as the application icon.
+  * `AppSettings.iconPath`: Path to a 32-bit RGBA PNG file to be used as the application icon.
 
 ## An Example File
 
