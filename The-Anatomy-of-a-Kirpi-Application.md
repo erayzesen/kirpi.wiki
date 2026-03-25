@@ -4,18 +4,6 @@ When you start a project with Kirpi, the first thing you need to know is that th
 run(title:string,load: proc(), update: proc(dt:float), draw: proc(), config : proc (settings : var AppSettings)=nil)
 ```
 
-## 1. Load Callback
-
-The `load` procedure is the first callback triggered after the application starts. Its primary responsibility is to safely load resources like Textures, Sounds, and Fonts when your project begins. This stage is crucial because it answers the engine's question: "The core systems are ready and the window is open; what should I prepare next?" Naturally, it also handles any code blocks that need to be executed exactly once at startup.
-
-## 2. Update Callback
-
-Once the base components are ready and the `load` procedure has finished, it is time for the main loop. The `update` callback contains the code blocks that will run every single frame. When defining the update procedure, you must include a parameter named `dt` (delta time), which provides the duration of the current frame. This ensures your logic remains consistent regardless of the frame rate.
-
-## 3. Draw Callback
-
-The draw callback is dedicated to all visual rendering commands. This is where you use Graphics API methods to draw textures, shapes, and text. All rendering-related logic must reside here.
-
 ```nim
 # Example of the logic flow in Kirpi
 proc load() =
@@ -39,6 +27,19 @@ run ("My Application Title",load,update,draw,config)
 #run ("My Application Title",load,update,draw)
 
 ```
+
+## 1. Load Callback
+
+The `load` procedure is the first callback triggered after the application starts. Its primary responsibility is to safely load resources like Textures, Sounds, and Fonts when your project begins. This stage is crucial because it answers the engine's question: "The core systems are ready and the window is open; what should I prepare next?" Naturally, it also handles any code blocks that need to be executed exactly once at startup.
+
+## 2. Update Callback
+
+Once the base components are ready and the `load` procedure has finished, it is time for the main loop. The `update` callback contains the code blocks that will run every single frame. When defining the update procedure, you must include a parameter named `dt` (delta time), which provides the duration of the current frame. This ensures your logic remains consistent regardless of the frame rate.
+
+## 3. Draw Callback
+
+The draw callback is dedicated to all visual rendering commands. This is where you use Graphics API methods to draw textures, shapes, and text. All rendering-related logic must reside here.
+
 
 ### Execution Order
 
