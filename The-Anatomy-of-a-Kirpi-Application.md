@@ -64,7 +64,7 @@ The config procedure is used to define the technical specifications of your appl
 * Performance & Debugging:
   * `AppSettings.fps`: Sets the target frames per second (default is 60)
 
-  * `AppSettings.printFPS` & `appSettings.printFrameTime`: Helpful debugging toggles to monitor performance in the console.
+  * `AppSettings.printFPS` & `AppSettings.printFrameTime`: Helpful debugging toggles to monitor performance in the console.
 
 * Rendering Quality:
   * `AppSettings.defaultTextureFilter`: Defines how textures are scaled (e.g., `TextureFilterSettings.Linear` for smooth or `TextureFilterSettings.Nearest` for pixel art).
