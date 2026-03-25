@@ -38,7 +38,7 @@ Once the base components are ready and the `load` procedure has finished, it is 
 
 ## 3. Draw Callback
 
-The draw callback is dedicated to all visual rendering commands. This is where you use Graphics API methods to draw textures, shapes, and text. All rendering-related logic must reside here.
+The `draw` callback is dedicated to all visual rendering commands. This is where you use Graphics API methods to draw textures, shapes, and text. All rendering-related logic must reside here.
 
 
 ### Execution Order
