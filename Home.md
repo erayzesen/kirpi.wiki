@@ -1,4 +1,4 @@
-Welcome to the **Kirpi** wiki page. This page aims to serve as a basic reference for using the Kirpi framework. Kirpi is designed as a small and elegant core framework written in Nim for both your creative coding projects and your 2D game projects, while still allowing it to be extended with extensions.
+Welcome to the **kirpi** wiki page. This page aims to serve as a basic reference for using the Kirpi framework. Kirpi is designed as a small and elegant core framework written in Nim for both your creative coding projects and your 2D game projects, while still allowing it to be extended with extensions.
 
 
 ### Basics of Kirpi
